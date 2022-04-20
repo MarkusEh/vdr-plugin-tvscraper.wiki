@@ -24,7 +24,7 @@ Example 3:
 * The text "Kartenhaus" will be used to find the correct season/episode
 
 ## Identify the correct match
-Far each entry in the list of possible matches a probability between 0 and 1 is calculated. This is done in several steps.
+For each entry in the list of possible matches a probability between 0 and 1 is calculated. This is done in several steps.
 ### Step 1: Use information returned by the search API
 Which information is returned depends on the database. The plugin uses everything available, like:
 * Text (Name, alias names, original name)
@@ -45,4 +45,12 @@ Again, the plugin compares the probability of the best match with the probabilit
 If required (the distance is not high enough), step 3 is applied:
 ### Step 3: Use additional information, which must be retrieved from the internet databases
 Currently, this applies only to the episode list. This is not cached in the plugin's database, as it is rather large and not required in most cases.
-So, for TV shows, an additional 
+So, for TV shows, an episode match is an additional information.
+
+### Combining all information to one final value
+Each single information is error prone, for example the information in the internet database can be wrong, the EPG information can be wrong, ...
+
+Even in such a situation, in most cases, the algorithm still finds the correct match. The wrong information is "overruled" by correct information.
+
+To achieve this, a probability / matching value for each peace of information is calculated and multiplied with a weight factor. All these weighted probability / matching values are summed up, and divided by an norming factor. The result is the overall matching probability of this possible match.
+
