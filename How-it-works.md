@@ -61,8 +61,7 @@ Example:
 * searchResultTvMovie::log, i: 3, match: 1.000000, weight 0,200000, desc: Duration
 * searchResultTvMovie::log, i: 4, match: 0.353553, weight 0,300000, desc: Actors
 * searchResultTvMovie::log, i: 5, match: 0.000000, weight 0,100000, desc: Director Writer
-* searchResultTvMovie::log, getMatch(): 0.739338
-The final probability result is 0.739338.
+* searchResultTvMovie::log, getMatch(): 0.739338 . This is the final probability
 
 Overall, this works very well in most cases.
 For some events, there is really no (or almost no) information available.
