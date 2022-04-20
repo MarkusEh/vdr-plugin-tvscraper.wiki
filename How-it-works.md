@@ -53,7 +53,7 @@ Each single information is error prone, for example the information in the inter
 
 Even in such a situation, in most cases, the algorithm still finds the correct match. The wrong information is "overruled" by correct information.
 
-To achieve this, a probability / matching value for each peace of information is calculated and multiplied with a weight factor. All these weighted probability / matching values are summed up, and divided by an norming factor. The result is the overall matching probability of this possible match.
+To achieve this, a probability / matching value for each peace of information is calculated and multiplied with a weight factor. All these weighted probability / matching values are summed up, and divided by a norming factor. The result is the overall matching probability of this possible match.
 Example:
 * searchResultTvMovie::log, id: -72073, title: "star trek - deep space nine"
 * searchResultTvMovie::log, i: 0, match: 0.875000, weight 0,600000, desc: Text
