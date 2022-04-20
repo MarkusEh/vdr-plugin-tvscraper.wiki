@@ -15,6 +15,5 @@ Example 2:
 * In the EPG, the movie is displayed as "Das Kabinett des Dr. Parnassus"
 * There is nor search result for "Das Kabinett des Dr. Parnassus"
 * Here, we are lost: The plugin does not know where to split this text
-* An entry in override.conf is required:
-** substitute;Das Kabinett des Dr. Parnassus;Das Kabinett des Doktor Parnassus
+* An entry in override.conf is required: "substitute;Das Kabinett des Dr. Parnassus;Das Kabinett des Doktor Parnassus"
 * Note: Real good search engines know that "Dr." is the same as "Doktor", and find such matches. For this plugin, that feature is out of scope, you have to use override.conf or rename the recording
