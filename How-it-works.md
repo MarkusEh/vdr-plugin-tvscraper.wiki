@@ -30,6 +30,7 @@ Which information is returned depends on the database. The plugin uses everythin
 * Text (Name, alias names, original name)
 * Year
 * Vote average and vote count
+
 The plugin compares the probability of the best match with the probability of the second best match.
 If the distance is high enough, the best match is found.
 Otherwise, step 2 is applied:
