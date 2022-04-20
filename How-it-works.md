@@ -53,4 +53,24 @@ Each single information is error prone, for example the information in the inter
 Even in such a situation, in most cases, the algorithm still finds the correct match. The wrong information is "overruled" by correct information.
 
 To achieve this, a probability / matching value for each peace of information is calculated and multiplied with a weight factor. All these weighted probability / matching values are summed up, and divided by an norming factor. The result is the overall matching probability of this possible match.
+Example:
+* searchResultTvMovie::log, id: -72073, title: "star trek - deep space nine"
+* searchResultTvMovie::log, i: 0, match: 0.875000, weight 0,600000, desc: Text
+* searchResultTvMovie::log, i: 1, match: 1.000000, weight 0,100000, desc: Year
+* searchResultTvMovie::log, i: 2, match: 0.890064, weight 0,200000, desc: Vote, ..
+* searchResultTvMovie::log, i: 3, match: 1.000000, weight 0,200000, desc: Duration
+* searchResultTvMovie::log, i: 4, match: 0.353553, weight 0,300000, desc: Actors
+* searchResultTvMovie::log, i: 5, match: 0.000000, weight 0,100000, desc: Director Writer
+* searchResultTvMovie::log, getMatch(): 0.739338
+The final probability result is 0.739338.
+
+Overall, this works very well in most cases.
+For some events, there is really no (or almost no) information available.
+Example: "heute".
+Title is "heute", subtitle is not available, and there is no description. We only have this text and the duration. So,  some help is required in override.conf: "settype;heute;series".
+
+Another example: "Wetter", without title and subtitle. There is no correct match in the internet databases, still the plugin will find a wrong match. Solution again with override.conf: "ignore;Wetter"
+
+
+
 
