@@ -6,6 +6,7 @@
 If yes, read on. The plugin can create timers for this. Use the following settings in the plugin setup menu:
 
 ### "Create timers to improve and complement recordings":
+Default: "no"
 Select "yes" to activate this feature. Note: This might result in many new timers.
 The following settings give you some control:
 
