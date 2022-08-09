@@ -3,10 +3,11 @@
 * You have some recordings of a collection, and would like to have the missing movies in this collection?
 * You have some episodes of a TV show, and would like to get the missing ones?
 
-If yes, read on. The plugin can create timers for this.
+If yes, read on. The plugin can create timers for this. Use the following settings in the plugin setup menu:
 
-In the plugin setup menu, select "yes" for "Create timers to improve and complement recordings".
-This allows the following settings:
+### "Create timers to improve and complement recordings":
+Select "yes" to activate this feature. Note: This might result in many new timers.
+The following settings give you some control:
 
 ### "HD channels":
 You can select which channels send in HD.
