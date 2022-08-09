@@ -22,3 +22,6 @@ Default: All folders are included, except you explicitly exclude them here.
 Here you can select TV shows, for which missing episodes will be recorded.
 Default: The missing episodes are not recorded. Except for TV shows where you explicitly enable this here.
 
+### "ScrapChannels":
+While this is a general setting, and not only for creating auto timers, it has also an effect on auto timers:
+Auto timers are created only for successfully scraped events (we know the movie / TV episode). If you disable a channel here, the events in this channel will not be scraped -> we don't know the movie / TV episode -> no timers will be crated
