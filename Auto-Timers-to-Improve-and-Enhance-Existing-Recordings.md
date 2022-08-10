@@ -25,3 +25,12 @@ Default: The missing episodes are not recorded. Except for TV shows where you ex
 ### "ScrapChannels":
 While this is a general setting, and not only for creating auto timers, it has also an effect on auto timers:
 Auto timers are created only for successfully scraped events (we know the movie / TV episode). If you disable a channel here, the events in this channel will not be scraped -> we don't know the movie / TV episode -> no timers will be crated
+
+## Additional hints:
+
+### Timers created, which you don't need?
+In this case, disable the timer. Don't delete the timer, the plugin will re-create deleted timers
+
+### Priority of timers?
+The timers created have priority 10.
+
