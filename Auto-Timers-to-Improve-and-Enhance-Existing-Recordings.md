@@ -8,13 +8,14 @@ If yes, read on. The plugin can create timers for this.
 ## Settings in the plugin setup menu
 
 ### "Create timers to improve and complement recordings":
-Default: "no"
+Default: "no".
 Select "yes" to activate this feature. Note: This might result in many new timers.
 The following settings give you some control:
 
 ### "HD channels":
 You can select which channels send in HD.
 Default, if you never used this menu: All channels with names ending in "HD" are HD channels.
+Once you used this menu, the HD channels are saved. All new channels are considered as SD, until you change them to HD in this menu.
 
 ### "Recording folders to improve":
 Here you can exclude folders, to avoid too many / unwanted timers.
