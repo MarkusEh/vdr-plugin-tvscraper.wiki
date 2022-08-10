@@ -3,7 +3,9 @@
 * You have some recordings of a collection, and would like to have the missing movies in this collection?
 * You have some episodes of a TV show, and would like to get the missing ones?
 
-If yes, read on. The plugin can create timers for this. Use the following settings in the plugin setup menu:
+If yes, read on. The plugin can create timers for this.
+
+## Settings in the plugin setup menu
 
 ### "Create timers to improve and complement recordings":
 Default: "no"
