@@ -37,3 +37,7 @@ In this case, disable the timer. Don't delete the timer, the plugin will re-crea
 ### Priority of timers?
 The timers created have priority 10.
 
+### Path of timers?
+As default, timers will record in the same path as the recording that caused the time is in.
+To change this default, you can use the plugin parameter "autoTimersPath". Example:
+--autoTimersPath="example~autoTimerRecordings"
