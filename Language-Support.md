@@ -13,3 +13,8 @@ If a translation in the system language is not available in the external databas
 You can also assign channels to an additional language. For this, you should select the EPG language of the channel.
 This will help the plugin to assign the correct movie / TV show / episode to the EPG events and recordings.
 Note: Information from the external database about the movie / TV show / episode will still be displayed in the system language.
+If a channel is not explicitly assigned to a language, the plugin assumes that the channels EPG is in the system language.
+
+# Assign languages to channels
+
+This is done in the setup menu. All channels in the current channels.conf are listed. If there is a recording from another channel (which might not exist any more), the channel is also listed, after the channels in channels.conf
